@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Smart Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="Smart Shopping home">
+          <span class="brand-mark">S.S</span>
+          <span>Smart Shopping</span>
+        </a>
+        <form class="searchbar" action="products.html">
+          <select aria-label="Category">
+            <option>All</option>
+            <option>Groceries</option>
+            <option>Fashion</option>
+            <option>Electronics</option>
+            <option>Home</option>
+          </select>
+          <input type="search" placeholder="Search products" aria-label="Search products">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="account-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="register.html">Register</a>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container subbar-inner">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a class="active" href="login.html">Sign in</a>
+        <a href="register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="container">
+      <div class="auth-card">
+        <h1>Sign in</h1>
+        <p>Access your shopping account.</p>
+        <form class="form">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="name@example.com">
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Password">
+          </div>
+          <div class="form-row">
+            <label class="muted"><input type="checkbox"> Remember me</label>
+            <a class="muted" href="#">Forgot password?</a>
+          </div>
+          <button class="btn btn-primary" type="submit">Login</button>
+          <p class="muted">New customer? <a href="register.html">Create an account</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

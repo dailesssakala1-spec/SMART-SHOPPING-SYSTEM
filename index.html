@@ -1,22 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First VS Code Website</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Shopping System</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Website</h1>
-    </header>
-    <main>
-        <p>This is a simple site built in VS Code.</p>
-        <button id="clickBtn">Click Me</button>
-    </main>
-    <footer>
-        <p>© 2026 My Website</p>
-    </footer>
-    <script src="script.js"></script>
+  <header>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="Smart Shopping home">
+          <span class="brand-mark">S.S</span>
+          <span>Smart Shopping</span>
+        </a>
+        <form class="searchbar" action="products.html">
+          <select aria-label="Category">
+            <option>All</option>
+            <option>Groceries</option>
+            <option>Fashion</option>
+            <option>Electronics</option>
+            <option>Home</option>
+          </select>
+          <input type="search" placeholder="Search products" aria-label="Search products">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="account-links">
+          <a href="login.html">Sign in</a>
+          <a href="register.html">Register</a>
+          <a href="products.html">Products</a>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container subbar-inner">
+        <a class="active" href="index.html">Home</a>
+        <a href="products.html">All Products</a>
+        <a href="#">Deals</a>
+        <a href="#">Categories</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="kicker">Fair shopping made simple</span>
+          <h1>Everything you need, in one place.</h1>
+          <p>
+            Browse products, compare prices, and shop with less stress at the fair in Zambia.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="products.html">Shop now</a>
+            <a class="btn btn-secondary" href="register.html">Create account</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- IMAGE NEEDED: save your hero image here and update the src path -->
+          <div class="banner">
+            <img class="hero-image" src="images/hero-image.jpg" alt="Smart shopping marketplace banner">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+          <p class="section-copy">A quick way to move through the fair.</p>
+        </div>
+        <div class="category-row">
+          <span class="chip">Groceries</span>
+          <span class="chip">Fashion</span>
+          <span class="chip">Electronics</span>
+          <span class="chip">Home</span>
+          <span class="chip">Beauty</span>
+          <span class="chip">Local brands</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured products</h2>
+          <p class="section-copy">Simple cards, clear prices, easy to scan.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the groceries image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-groceries.jpg" alt="Fresh produce pack">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Fresh produce pack</h3>
+              <div class="muted">Local vegetables and essentials</div>
+              <div class="price">ZMW 65</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the fashion image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-fashion.jpg" alt="Casual wear set">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Casual wear set</h3>
+              <div class="muted">Modern clothing for daily use</div>
+              <div class="price">ZMW 180</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the electronics image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-electronics.jpg" alt="Portable speaker">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Portable speaker</h3>
+              <div class="muted">Compact audio for travel</div>
+              <div class="price">ZMW 240</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the home image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-home.jpg" alt="Kitchen storage set">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Kitchen storage set</h3>
+              <div class="muted">Practical home item</div>
+              <div class="price">ZMW 95</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Smart Shopping System</span>
+      <span>Clean storefront design for Zambia.</span>
+    </div>
+  </footer>
 </body>
 </html>

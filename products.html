@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Smart Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="Smart Shopping home">
+          <span class="brand-mark">S.S</span>
+          <span>Smart Shopping</span>
+        </a>
+        <form class="searchbar" action="products.html">
+          <select aria-label="Category">
+            <option>All</option>
+            <option>Groceries</option>
+            <option>Fashion</option>
+            <option>Electronics</option>
+            <option>Home</option>
+          </select>
+          <input type="search" placeholder="Search products" aria-label="Search products">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="account-links">
+          <a href="login.html">Sign in</a>
+          <a href="register.html">Register</a>
+          <a href="index.html">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container subbar-inner">
+        <a href="index.html">Home</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="#">Deals</a>
+        <a href="#">Categories</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>All products</h2>
+          <p class="section-copy">A simple catalog view for browsing and comparing items.</p>
+        </div>
+
+        <div class="category-row" style="margin-bottom: 16px;">
+          <span class="chip">All items</span>
+          <span class="chip">Groceries</span>
+          <span class="chip">Fashion</span>
+          <span class="chip">Electronics</span>
+          <span class="chip">Home</span>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the groceries image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-groceries.jpg" alt="Fresh produce pack">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Fresh produce pack</h3>
+              <div class="muted">Local vegetables and essentials</div>
+              <div class="price">ZMW 65</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the fashion image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-fashion.jpg" alt="Casual wear set">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Casual wear set</h3>
+              <div class="muted">Modern clothing for daily use</div>
+              <div class="price">ZMW 180</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the electronics image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-electronics.jpg" alt="Portable speaker">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Portable speaker</h3>
+              <div class="muted">Compact audio for travel</div>
+              <div class="price">ZMW 240</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the home image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-home.jpg" alt="Kitchen storage set">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Kitchen storage set</h3>
+              <div class="muted">Practical home item</div>
+              <div class="price">ZMW 95</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the snacks image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-snacks.jpg" alt="Snack bundle">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Snack bundle</h3>
+              <div class="muted">Quick grab-and-go items</div>
+              <div class="price">ZMW 40</div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <!-- IMAGE NEEDED: save the mobile accessory image here and update the src path if needed -->
+            <div class="product-media">
+              <img class="product-image" src="images/product-accessories.jpg" alt="Phone accessory pack">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Phone accessory pack</h3>
+              <div class="muted">Chargers, cables, and essentials</div>
+              <div class="price">ZMW 120</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Products page</span>
+      <span>Static catalog layout.</span>
+    </div>
+  </footer>
+</body>
+</html>

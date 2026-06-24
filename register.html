@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Smart Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="Smart Shopping home">
+          <span class="brand-mark">S.S</span>
+          <span>Smart Shopping</span>
+        </a>
+        <form class="searchbar" action="products.html">
+          <select aria-label="Category">
+            <option>All</option>
+            <option>Groceries</option>
+            <option>Fashion</option>
+            <option>Electronics</option>
+            <option>Home</option>
+          </select>
+          <input type="search" placeholder="Search products" aria-label="Search products">
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+        <div class="account-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="login.html">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container subbar-inner">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="login.html">Sign in</a>
+        <a class="active" href="register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="container">
+      <div class="auth-card">
+        <h1>Create account</h1>
+        <p>Join Smart Shopping to browse products faster.</p>
+        <form class="form">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" type="text" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="name@example.com">
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" type="tel" placeholder="+260 ...">
+          </div>
+          <div class="field">
+            <label for="role">Account type</label>
+            <select id="role">
+              <option>Buyer</option>
+              <option>Vendor</option>
+              <option>Admin</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Create password">
+          </div>
+          <button class="btn btn-primary" type="submit">Register</button>
+          <p class="muted">Already have an account? <a href="login.html">Sign in</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
